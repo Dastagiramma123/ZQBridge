@@ -1,2 +1,0 @@
-# ZQBridge
-ZQBridge
